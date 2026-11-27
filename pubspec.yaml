@@ -1,0 +1,24 @@
+name: smart_paywall_pro_kit
+description: >-
+  Pro paywall, 24h rewarded ad-free pass, and SHA-256 promo code toolkit for
+  Flutter with pluggable billing backend and Material 3 EN/Bangla UI.
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_paywall_pro_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  crypto: ^3.0.3
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
